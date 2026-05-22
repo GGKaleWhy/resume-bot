@@ -1,0 +1,8 @@
+.venv/
+.env
+.idea/
+.playwright-mcp/
+tailored_resumes/
+__pycache__/
+*.pyc
+*.pyo

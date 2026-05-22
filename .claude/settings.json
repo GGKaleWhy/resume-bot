@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(*)",
+      "PowerShell(New-Item -ItemType Directory *)",
+      "PowerShell(Remove-Item *temp_resume.md*)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(cd *; .\\.venv\\Scripts\\python.exe .\\.claude\\skills\\tailor-resume\\generate_pdf.py)"
+    ]
+  }
+}
